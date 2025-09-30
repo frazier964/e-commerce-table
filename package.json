@@ -1,0 +1,25 @@
+{
+  "name": "e-commerce-table",
+  "version": "1.0.0",
+  "description": "E-commerce table project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx live-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frazier964/e-commerce-table.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/frazier964/e-commerce-table/issues"
+  },
+  "homepage": "https://github.com/frazier964/e-commerce-table#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
